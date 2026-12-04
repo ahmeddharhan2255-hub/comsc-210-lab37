@@ -16,13 +16,6 @@ int sum_ascii(string name){
 
 int main() {
 
-    string names;
-
-    cout << "What strings ascii values would you like to check: " << endl;
-    cin >> names;
-
-    cout << sum_ascii(names) << endl;
-
     ifstream file("data.txt");
 
     if(!file.is_open()){
@@ -30,7 +23,13 @@ int main() {
         return 1;
     }
 
-    
+    string data;
+    int sum = 0;
+    while(getline(file,data)){
+        sum += sum_ascii(data);
+    }
+
+    cout << sum << endl;
 
     return 0;
 }
