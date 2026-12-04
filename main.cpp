@@ -30,13 +30,17 @@ int main() {
     }
 
     string data;
-    int sum = 0;
     while(getline(file,data)){
-        sum += get_hash_index(data);
+        int index = get_hash_index(data);
+
+        hash_table[index].push_back(data);
+
     }
 
-    cout << sum << endl;
-
+    for(const auto& hash: hash_table){
+        cout << hash.first << " ";
+        cout << hash.second << endl; 
+    }
     return 0;
 }
 
