@@ -2,9 +2,12 @@
 #include <string>
 #include <fstream>
 #include <map>
+#include <list>
 using namespace std;
 
-int sum_ascii(string name){
+const int SIZE = 100185;
+
+int get_hash_index(string name){
 
     int sum = 0;
 
@@ -12,10 +15,12 @@ int sum_ascii(string name){
         sum += (int) c;
     }
     
-    return sum;
+    return sum % SIZE;
 }
 
 int main() {
+
+    map <int,list<string>> hash_table;
 
     ifstream file("data.txt");
 
@@ -27,7 +32,7 @@ int main() {
     string data;
     int sum = 0;
     while(getline(file,data)){
-        sum += sum_ascii(data);
+        sum += get_hash_index(data);
     }
 
     cout << sum << endl;
