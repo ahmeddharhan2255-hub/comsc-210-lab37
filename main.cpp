@@ -17,13 +17,6 @@ int main() {
 
     string names;
 
-    char a = 'A';
-    cout << a << endl;
-    cout << (int) a << endl;
-    int b = 66;
-    cout << b << endl;
-    cout << (char) b << endl;
-
     cout << "What strings ascii values would you like to check: " << endl;
     cin >> names;
 
