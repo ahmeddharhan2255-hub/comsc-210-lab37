@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <fstream>
 using namespace std;
 
 int sum_ascii(string name){
@@ -21,6 +22,15 @@ int main() {
     cin >> names;
 
     cout << sum_ascii(names) << endl;
+
+    ifstream file("data.txt");
+
+    if(!file.is_open()){
+        cout << "Error! Error! File could not be opened!" << endl;
+        return 1;
+    }
+
+    
 
     return 0;
 }
