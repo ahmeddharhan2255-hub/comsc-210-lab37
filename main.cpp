@@ -21,6 +21,7 @@ int get_hash_index(string name){
 int main() {
 
     map <int,list<string>> hash_table;
+    int CHOICE = 0;
 
     ifstream file("data.txt");
 
@@ -37,6 +38,10 @@ int main() {
 
     }
     
+    while(CHOICE != 6){
+        
+    }
+
     int count = 0;
     for(const auto& hash: hash_table){
 
