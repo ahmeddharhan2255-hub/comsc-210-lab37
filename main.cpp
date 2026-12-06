@@ -64,14 +64,26 @@ int main() {
                     count++;
 
                 }
+
+                break;
             case 2:
                 int key;
 
-                cout << "Enter the key you wanto to search with" << endl;
+                cout << "Enter the key you want to checl" << endl;
 
                 cin >> key;
 
                 auto it = hash_table.find(key);
+
+                if(it != hash_table.end()){
+                    cout << "Key " << it->first << endl;
+                }
+                else{
+                    cout << "Key couldn't be found" << endl;
+                }
+
+                break;
+
             case 3:
 
             case 4:
