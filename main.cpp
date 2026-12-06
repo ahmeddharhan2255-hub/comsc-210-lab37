@@ -65,7 +65,13 @@ int main() {
 
                 }
             case 2:
+                int key;
 
+                cout << "Enter the key you wanto to search with" << endl;
+
+                cin >> key;
+
+                auto it = hash_table.find(key);
             case 3:
 
             case 4:
