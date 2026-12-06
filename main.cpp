@@ -46,8 +46,10 @@ int main() {
         cout << "5. Modify A Key " << endl;
         cout << "6. Exit" << endl;
 
+        cin >> CHOICE;
+
         switch (CHOICE){
-            case 1:
+            case 1: {
                 int count = 0;
                 for(const auto& hash: hash_table){
 
@@ -63,10 +65,10 @@ int main() {
 
                     count++;
 
+                    }
                 }
-
                 break;
-            case 2:
+            case 2: {
                 int key;
 
                 cout << "Enter the key you want to checl" << endl;
@@ -74,7 +76,6 @@ int main() {
                 cin >> key;
 
                 auto it = hash_table.find(key);
-
                 if(it != hash_table.end()){
                     cout << "Key " << it->first << endl;
                 }
@@ -83,6 +84,8 @@ int main() {
                 }
 
                 break;
+
+            }
 
             case 3:
 
