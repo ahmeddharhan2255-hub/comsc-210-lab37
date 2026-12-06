@@ -39,7 +39,26 @@ int main() {
     }
     
     while(CHOICE != 6){
-        
+        cout << "1. Print First 100 Entries" << endl;
+        cout << "2. Search For A Key" << endl;
+        cout << "3. Add A Key" << endl;
+        cout << "4. Remove A Key" << endl;
+        cout << "5. Modify A Key " << endl;
+        cout << "6. Exit" << endl;
+
+        switch (CHOICE){
+            case 1:
+    
+            case 2:
+
+            case 3:
+
+            case 4:
+
+            case 5:
+
+            case 6:
+        }
     }
 
     int count = 0;
