@@ -48,7 +48,22 @@ int main() {
 
         switch (CHOICE){
             case 1:
-    
+                int count = 0;
+                for(const auto& hash: hash_table){
+
+                    if (count >= 100){
+                        break;
+                    }
+
+                    cout << hash.first << endl;
+                    
+                    for(const auto& hash2: hash.second){
+                        cout << hash2 << endl;
+                    }
+
+                    count++;
+
+                }
             case 2:
 
             case 3:
@@ -59,22 +74,6 @@ int main() {
 
             case 6:
         }
-    }
-
-    int count = 0;
-    for(const auto& hash: hash_table){
-
-        if(count >= 100){
-            break;
-        }
-
-        cout << hash.first << " ";
-
-        for(const auto& hash2: hash.second){
-            cout << hash2 << endl;
-        }
-
-        count++;
     }
 
     return 0;
