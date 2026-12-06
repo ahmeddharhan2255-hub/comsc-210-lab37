@@ -87,7 +87,16 @@ int main() {
 
             }
 
-            case 3:
+            case 3: {
+                int key;
+                int value;
+
+                cout << "Enter The Key You Want To Add" << endl;
+                cin >> key;
+
+                cout << "Enter The Value You Want To Add " << endl;
+                cin >> value;
+            }
 
             case 4:
 
