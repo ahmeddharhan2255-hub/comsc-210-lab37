@@ -88,14 +88,14 @@ int main() {
             }
 
             case 3: {
-                int key;
-                int value;
-
-                cout << "Enter The Key You Want To Add" << endl;
-                cin >> key;
+                string value;
 
                 cout << "Enter The Value You Want To Add " << endl;
                 cin >> value;
+
+                int index = get_hash_index(value);
+
+                hash_table[index].push_back(value)
             }
 
             case 4:
