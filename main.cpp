@@ -73,7 +73,7 @@ int main() {
             case 2: {
                 int key;
 
-                cout << "Enter the key you want to checl" << endl;
+                cout << "Enter the key you want to check" << endl;
 
                 cin >> key;
 
@@ -99,6 +99,8 @@ int main() {
 
                 hash_table[index].push_back(value);
 
+                cout << value << " was added!" << endl;
+
                 break;
             }
 
@@ -119,7 +121,7 @@ int main() {
                 break;
             }
 
-            case 5:{
+            case 5: {
                 int key;
                 string new_value;
 
@@ -131,17 +133,26 @@ int main() {
                 auto it = hash_table.find(key);
 
                 if(it != hash_table.end()){
-                    hash_table[key].push_back(new_value);
 
+                    it->second.front() = new_value;
+
+                    cout << "Key successfully updated" << endl;
                 }
+                else{
+                    cout << "The key you entered doesn't exist" << endl;
+                }
+
+                break;
             }
 
             case 6:{
-
+                cout << "Exiting" << endl;
+                return 0;
             }
+
+            default:
+                cout << "Invalid entry! Try again" << endl;
         }
     }
-
-    return 0;
 }
 
