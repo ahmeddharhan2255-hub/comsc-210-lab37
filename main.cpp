@@ -130,8 +130,10 @@ int main() {
 
                 auto it = hash_table.find(key);
 
-                if(it != hash_table.end())
-                hash_table[key].push_back(new_value);
+                if(it != hash_table.end()){
+                    hash_table[key].push_back(new_value);
+
+                }
             }
 
             case 6:{
@@ -142,3 +144,4 @@ int main() {
 
     return 0;
 }
+
