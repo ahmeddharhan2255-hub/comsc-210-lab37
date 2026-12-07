@@ -8,17 +8,7 @@
 using namespace std;
 
 const int SIZE = 100185;
-
-int get_hash_index(string name){
-
-    int sum = 0;
-
-    for(char c : name){
-        sum += (int) c;
-    }
-    
-    return sum % SIZE;
-}
+int get_hash_index(string name);
 
 int main() {
 
@@ -156,3 +146,13 @@ int main() {
     }
 }
 
+int get_hash_index(string name){
+
+    int sum = 0;
+
+    for(char c : name){
+        sum += (int) c;
+    }
+    
+    return sum % SIZE;
+}
