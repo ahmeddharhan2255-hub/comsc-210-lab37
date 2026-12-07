@@ -1,3 +1,5 @@
+// COMSC-210 | Lab 38 | Ahmad Dharhan
+
 #include <iostream>
 #include <string>
 #include <fstream>
@@ -118,7 +120,18 @@ int main() {
             }
 
             case 5:{
+                int key;
+                string new_value;
 
+                cout << "Which key would you like to modify?" << endl;
+                cin >> key;
+                cout << "What would you like to modify it to? " << endl;
+                cin >> new_value;
+
+                auto it = hash_table.find(key);
+
+                if(it != hash_table.end())
+                hash_table[key].push_back(new_value);
             }
 
             case 6:{
