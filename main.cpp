@@ -95,14 +95,35 @@ int main() {
 
                 int index = get_hash_index(value);
 
-                hash_table[index].push_back(value)
+                hash_table[index].push_back(value);
+
+                break;
             }
 
-            case 4:
+            case 4:{
+                int key;
 
-            case 5:
+                cout << "Enter the Key you want to remove" << endl;
+                cin >> key;
 
-            case 6:
+                if(hash_table.erase(key) > 0){
+                    cout << "The Key " << key << " was erased from the hash table" << endl;
+                }
+                else{
+                    cout << "Invalid Key or Could Not be found " << endl;
+
+                }
+
+                break;
+            }
+
+            case 5:{
+
+            }
+
+            case 6:{
+
+            }
         }
     }
 
