@@ -45,21 +45,24 @@ int main() {
                 int count = 0;
                 for(const auto& hash: hash_table){
 
+                    for(const auto& hash2: hash.second){
+                        if(count >= 100){
+                            break;
+                        }
+                        
+                    
+                        cout << "Key " << hash.first << endl;
+                        cout << "Value " << hash2 << endl;
+
+                        count ++;
+
+                    }
                     if (count >= 100){
                         break;
                     }
-
-                    cout << hash.first << endl;
-                    
-                    for(const auto& hash2: hash.second){
-                        cout << hash2 << endl;
-                    }
-
-                    count++;
-
-                    }
                 }
                 break;
+            }
             case 2: {
                 int key;
 
@@ -70,6 +73,10 @@ int main() {
                 auto it = hash_table.find(key);
                 if(it != hash_table.end()){
                     cout << "Key " << it->first << endl;
+
+                    for(const auto& value: it->second){
+                        cout << "Value: " << value << endl;
+                    }
                 }
                 else{
                     cout << "Key couldn't be found" << endl;
